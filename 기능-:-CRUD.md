@@ -25,10 +25,8 @@ int updateReseveration(Reseveration *s){
 
 
 
-
 * Delete
 > 예약자 정보 삭제에 사용되는 함수
-
 ```
 int deleteReseveration(Reseveration *s){
     s->phone_no=-1;
